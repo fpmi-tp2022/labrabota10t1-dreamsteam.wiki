@@ -67,4 +67,7 @@ As a <b>user</b>, I want to <b>unbook tickets I do not need (if it is available)
 
 As a <b>user</b>, I want to <b>navigate through pages</b>, so that I can <b>get all information</b>
 
+# Use case Diagram
+
+<img src="https://user-images.githubusercontent.com/75540967/173223863-0156f530-ff07-419b-beab-6b1384b21a13.png" height="600px">
 
