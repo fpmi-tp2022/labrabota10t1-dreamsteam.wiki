@@ -16,9 +16,8 @@
 
 <table>
 <tr>
-<td width="33%"><img src="https://user-images.githubusercontent.com/39462217/174164268-eefeff9b-023b-43be-8ae5-7040d9601b0b.png" height="500px"></td>
-<td width="33%"><img src="https://user-images.githubusercontent.com/39462217/174164280-11b2da61-b22e-4e78-bb6b-f594bcca14f1.png" height="500px"></td>
-<td width="33%"></td>
+<td width="50%"><img src="https://user-images.githubusercontent.com/39462217/174164268-eefeff9b-023b-43be-8ae5-7040d9601b0b.png" height="500px"></td>
+<td width="50%"><img src="https://user-images.githubusercontent.com/39462217/174164280-11b2da61-b22e-4e78-bb6b-f594bcca14f1.png" height="500px"></td>
 </tr>
 </table>
 
@@ -30,9 +29,8 @@
 
 <table>
 <tr>
-<td width="33%"><img src="https://user-images.githubusercontent.com/39462217/174164540-5b9276a5-8943-4f34-9ad0-5ed7627be5ea.png" height="500px"></td>
-<td width="33%"><img src="https://user-images.githubusercontent.com/39462217/174164588-b830802a-63f4-46b0-ad7c-5fa1df9b4087.png" height="500px"></td>
-<td width="33%"></td>
+<td width="50%"><img src="https://user-images.githubusercontent.com/39462217/174164540-5b9276a5-8943-4f34-9ad0-5ed7627be5ea.png" height="500px"></td>
+<td width="50%"><img src="https://user-images.githubusercontent.com/39462217/174164588-b830802a-63f4-46b0-ad7c-5fa1df9b4087.png" height="500px"></td>
 </tr>
 </table>
 
